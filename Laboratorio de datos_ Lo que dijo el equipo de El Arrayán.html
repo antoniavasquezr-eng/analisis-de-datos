@@ -1,0 +1,359 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Laboratorio de datos: Lo que dijo el equipo de El Arrayán</title>
+<meta name="claude:search" content="Actividad interactiva de un curso para líderes de escuelas rurales. Quien participa revisa un expediente con resultados de una encuesta, una pauta de observación y fragmentos de una conversación con el equipo de una escuela ficticia, y arma paso a paso un árbol de problemas simplificado: dato, problema priorizado, causa y acción de mejora. Al final compara su árbol con una versión comentada y copia sus respuestas. Es un laboratorio de diagnóstico de cultura y clima escolar.">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link href="https://fonts.googleapis.com/css2?family=Montserrat:wght@400;500;600;700;800&display=swap" rel="stylesheet">
+<style>
+:root{color-scheme:light dark;--bg:light-dark(#F7F0D4,#1b2140);--card:light-dark(#fffdf5,#262d52);--ink:light-dark(#33312E,#f4efdc);--soft:light-dark(#6b6670,#bcb6c4);--blue:light-dark(#4059AD,#8fa4ef);--blueb:#4059AD;--yel:light-dark(#F3DE8A,#5e5426);--cel:light-dark(#8AE1FC,#2e6f86);--gray:#A39BA8;--line:light-dark(#e3d9b4,#3a4270);--ok:light-dark(#1f7a5a,#7fd8b3);--warn:light-dark(#9a3b2b,#f0a493)}
+:root[data-theme=light]{color-scheme:light}:root[data-theme=dark]{color-scheme:dark}
+*{box-sizing:border-box;min-width:0}
+body{margin:0;background:var(--bg);color:var(--ink);font:16px/1.55 Montserrat,Arial,sans-serif;overflow-x:clip}
+h1,h2,h3{font-weight:800;line-height:1.1;margin:0 0 .5em;color:var(--blue)}
+h2{font-size:clamp(24px,4vw,32px)}h3{font-size:18px}
+p{margin:0 0 .8em;max-width:70ch}
+button,textarea,input{font:inherit;color:inherit}
+button{cursor:pointer;border-radius:999px;border:2px solid var(--blue);background:transparent;padding:10px 18px;min-height:44px;font-weight:700;color:var(--blue)}
+button.main{background:var(--blueb);color:#fff;border-color:var(--blueb)}
+button:focus-visible,textarea:focus-visible{outline:3px solid var(--cel);outline-offset:2px}
+textarea{width:100%;min-height:96px;border:2px solid var(--line);border-radius:14px;padding:12px;background:var(--card);font-size:16px;resize:vertical}
+.wrap{max-width:1100px;margin:0 auto;padding:0 18px}
+.card{background:var(--card);border-radius:18px;padding:20px;border:1px solid var(--line)}
+.note{background:var(--yel);border-radius:16px;padding:14px 18px;color:var(--ink)}
+.small{font-size:13px;color:var(--soft)}
+@media (prefers-reduced-motion:reduce){*,*::before,*::after{animation:none!important;transition:none!important}}
+</style>
+</head>
+<body>
+
+<style>
+header{padding:28px 0 18px}
+.hero{display:grid;grid-template-columns:minmax(0,1.4fr) minmax(0,1fr);gap:24px;align-items:center}
+.hero h1{font-size:clamp(30px,5vw,48px);line-height:1.05}
+.tag{display:inline-block;background:var(--cel);color:#1b2140;border-radius:999px;padding:4px 14px;font-weight:700;font-size:14px;margin-bottom:12px}
+.hero svg{width:100%;height:auto;max-height:230px}
+@media(max-width:700px){.hero{grid-template-columns:1fr}.hero svg{max-height:150px}}
+nav.steps{display:flex;flex-wrap:wrap;gap:8px;margin:18px 0 6px}
+nav.steps button{padding:8px 14px;font-size:14px;border-width:2px}
+nav.steps button[aria-current=step]{background:var(--blueb);color:#fff;border-color:var(--blueb)}
+nav.steps button.done::after{content:" ✓"}
+</style>
+<header>
+ <div class="wrap">
+  <div class="hero">
+   <div>
+    <span class="tag">Unidad 4 · Laboratorio de datos</span>
+    <h1>Lo que dijo el equipo de El Arrayán</h1>
+    <p>Después de la muestra de fin de año, el equipo de El Arrayán usó las tres herramientas del kit. Aquí tienes lo que encontró. Tu tarea: armar con esa evidencia un árbol de problemas simplificado (dato, problema priorizado, causa y acción) y compararlo con la versión del equipo del curso. Es el ensayo antes de hacer lo mismo con tu escuela.</p>
+   </div>
+   <svg viewBox="0 0 360 230" role="img" aria-label="Sendero punteado que une una escuela rural con un cuaderno y tres tarjetas de datos">
+    <path d="M30 200 C90 150 120 210 180 160 S270 90 320 70" fill="none" stroke="currentColor" stroke-width="3" stroke-dasharray="9 8" opacity=".55"/>
+    <g transform="translate(262 18)"><rect x="8" y="34" width="70" height="52" fill="#A39BA8"/><path d="M0 38 L43 6 L86 38Z" fill="#4059AD"/><rect x="35" y="56" width="16" height="30" rx="8" fill="#33312E"/><circle cx="43" cy="30" r="5" fill="#F7F0D4"/><line x1="43" y1="6" x2="43" y2="-8" stroke="#33312E" stroke-width="2"/><path d="M43 -8 h14 l-4 5 4 5 h-14z" fill="#F3DE8A"/></g>
+    <g transform="translate(14 150) rotate(-8)"><rect width="58" height="72" rx="6" fill="#8AE1FC" stroke="#33312E" stroke-width="2"/><line x1="12" y1="20" x2="46" y2="20" stroke="#33312E" stroke-width="2"/><line x1="12" y1="32" x2="46" y2="32" stroke="#33312E" stroke-width="2"/><line x1="12" y1="44" x2="38" y2="44" stroke="#33312E" stroke-width="2"/></g>
+    <g transform="translate(110 120)"><rect width="52" height="40" rx="6" fill="#F3DE8A" stroke="#33312E" stroke-width="2"/><rect x="9" y="22" width="8" height="12" fill="#4059AD"/><rect x="22" y="14" width="8" height="20" fill="#4059AD"/><rect x="35" y="26" width="8" height="8" fill="#4059AD"/></g>
+    <g transform="translate(176 92)"><rect width="52" height="40" rx="6" fill="#fffdf5" stroke="#33312E" stroke-width="2"/><circle cx="16" cy="20" r="7" fill="none" stroke="#33312E" stroke-width="2"/><circle cx="16" cy="20" r="2.5" fill="#33312E"/><line x1="28" y1="16" x2="44" y2="16" stroke="#33312E" stroke-width="2"/><line x1="28" y1="25" x2="40" y2="25" stroke="#33312E" stroke-width="2"/></g>
+    <g transform="translate(206 150)"><path d="M0 8 a8 8 0 0 1 8 -8 h34 a8 8 0 0 1 8 8 v16 a8 8 0 0 1 -8 8 h-26 l-10 9 v-9 a8 8 0 0 1 -6 -8z" fill="#8AE1FC" stroke="#33312E" stroke-width="2"/></g>
+    <g transform="translate(300 128)"><path d="M0 10 C10 -4 30 -4 34 8 C24 6 14 14 0 10Z" fill="#F3DE8A"/><circle cx="30" cy="6" r="1.6" fill="#33312E"/></g>
+   </svg>
+  </div>
+  <nav class="steps" aria-label="Pasos del laboratorio" id="nav"></nav>
+ </div>
+</header>
+
+<main class="wrap" id="app" style="padding-bottom:60px"></main>
+
+<style>
+.tabs{display:flex;flex-wrap:wrap;gap:8px;margin:6px 0 16px}
+.tabs button[aria-selected=true]{background:var(--blueb);color:#fff;border-color:var(--blueb)}
+.row{display:grid;grid-template-columns:minmax(0,2.2fr) minmax(0,1.6fr) 92px;gap:12px;align-items:center;padding:10px 0;border-bottom:1px solid var(--line)}
+.row:last-child{border-bottom:0}
+.it{font-size:15px}.it b{color:var(--blue)}
+.dim{display:block;font-size:13px;color:var(--soft)}
+.bar{display:flex;height:22px;border-radius:6px;overflow:hidden;background:var(--line)}
+.bar span{display:flex;align-items:center;justify-content:center;font-size:12px;font-weight:700}
+.avg{font-weight:800;font-size:18px;text-align:right}
+.band{display:block;font-size:12px;font-weight:700;border-radius:999px;padding:1px 8px;text-align:center;margin-top:2px}
+.b-f{background:#8AE1FC;color:#1b2140}.b-a{background:#F3DE8A;color:#33312E}.b-l{background:#5d5663;color:#fff}
+.legend{display:flex;flex-wrap:wrap;gap:12px;font-size:13px;margin:6px 0 4px}
+.legend i{display:inline-block;width:14px;height:14px;border-radius:3px;vertical-align:-2px;margin-right:5px}
+@media(max-width:640px){.row{grid-template-columns:minmax(0,1fr) 80px}.row .bar{grid-column:1/-1;order:3}}
+.quotes{display:grid;grid-template-columns:repeat(auto-fit,minmax(260px,1fr));gap:12px}
+.q{background:var(--card);border:1px solid var(--line);border-left:6px solid var(--cel);border-radius:14px;padding:14px 16px}
+.q b{display:block;font-size:13px;color:var(--soft);margin-bottom:4px}
+.grid2{display:grid;grid-template-columns:repeat(auto-fit,minmax(280px,1fr));gap:14px}
+.turns div{display:grid;grid-template-columns:150px minmax(0,1fr) 30px;gap:8px;align-items:center;margin:6px 0;font-size:14px}
+.turns span.f{height:18px;border-radius:5px;background:var(--blueb)}
+.therm{display:flex;gap:6px;align-items:flex-end;height:90px}
+.therm div{flex:1;background:var(--cel);border-radius:8px 8px 0 0;display:flex;align-items:flex-start;justify-content:center;font-weight:800;color:#1b2140;padding-top:4px;font-size:14px}
+.chips{display:flex;flex-wrap:wrap;gap:6px}.chips span{background:var(--yel);border-radius:999px;padding:3px 12px;font-size:14px}
+.chips span.off{background:transparent;border:1px dashed var(--gray);color:var(--soft);text-decoration:line-through}
+.navrow{display:flex;justify-content:space-between;gap:10px;flex-wrap:wrap;margin-top:24px}
+</style>
+
+<style>
+.ev{display:grid;grid-template-columns:repeat(auto-fill,minmax(240px,1fr));gap:10px;margin:14px 0}
+.ev button{border-radius:14px;text-align:left;font-weight:500;color:var(--ink);border:2px solid var(--line);background:var(--card);padding:12px 14px;font-size:15px}
+.ev button small{display:block;font-weight:700;font-size:12px;color:var(--blue);margin-bottom:4px}
+.ev button[aria-pressed=true]{border-color:var(--blueb);box-shadow:inset 0 0 0 2px var(--blueb);background:light-dark(#eef1fb,#313a6a)}
+.fb{border-radius:14px;padding:12px 16px;margin:10px 0;border:2px solid var(--line);background:var(--card)}
+.fb.good{border-color:var(--ok)}.fb.bad{border-color:var(--warn)}
+.probs{display:grid;gap:12px;margin:14px 0}
+.prob{background:var(--card);border:1px solid var(--line);border-radius:16px;padding:14px 16px}
+.seg{display:flex;flex-wrap:wrap;gap:6px;align-items:center;margin-top:8px;font-size:14px}
+.seg b{min-width:96px}
+.seg button{padding:6px 14px;min-height:40px;font-size:14px}
+.seg button[aria-pressed=true]{background:var(--blueb);color:#fff;border-color:var(--blueb)}
+.matrix{display:grid;grid-template-columns:28px minmax(0,1fr) minmax(0,1fr);grid-template-rows:minmax(110px,auto) minmax(110px,auto) 26px;gap:6px;margin:16px 0}
+.matrix .cell{border-radius:14px;padding:10px;font-size:13px;display:flex;flex-direction:column;gap:6px}
+.matrix .cell b{font-size:13px}
+.matrix .pin{background:var(--blueb);color:#fff;border-radius:999px;padding:2px 10px;font-weight:700;align-self:flex-start}
+.ax{font-size:12px;font-weight:700;color:var(--soft);display:flex;align-items:center;justify-content:center}
+.ax.v{writing-mode:vertical-rl;transform:rotate(180deg)}
+.pick{display:flex;flex-direction:column;gap:8px;margin:10px 0}
+.pick label{display:flex;gap:10px;align-items:flex-start;background:var(--card);border:2px solid var(--line);border-radius:14px;padding:10px 14px;cursor:pointer}
+.pick input{width:20px;height:20px;margin-top:3px;accent-color:#4059AD;flex:none}
+.sort{display:grid;gap:10px;margin:14px 0}
+.sort .s{background:var(--card);border:1px solid var(--line);border-radius:14px;padding:12px 16px}
+.sort .s .seg button{min-width:110px}
+.ladder{display:grid;gap:10px;margin:12px 0}
+.ladder .lv{display:grid;grid-template-columns:110px minmax(0,1fr);gap:10px;align-items:start}
+.ladder .lv b{color:var(--blue);padding-top:12px}
+@media(max-width:560px){.ladder .lv{grid-template-columns:1fr}.ladder .lv b{padding-top:0}}
+.checks label{display:flex;gap:10px;align-items:center;margin:6px 0;min-height:36px}
+.checks input{width:22px;height:22px;accent-color:#4059AD;flex:none}
+.cmp{display:grid;grid-template-columns:minmax(0,1fr) minmax(0,1fr);gap:14px}
+.cmp h3{margin-bottom:10px}
+.lvl{margin-bottom:14px}
+.lvl h4{margin:0 0 4px;font-size:14px;color:var(--soft);font-weight:700}
+.lvl .t{background:var(--card);border:1px solid var(--line);border-radius:12px;padding:10px 12px;white-space:pre-wrap}
+.lvl .t.empty{color:var(--soft);font-style:italic}
+.lvl .c{background:var(--yel);border-radius:12px;padding:8px 12px;font-size:14px;margin-top:6px}
+@media(max-width:760px){.cmp{grid-template-columns:1fr}}
+</style>
+
+<script>
+{
+const S={step:0,tab:0,ev:[],mat:{},prio:'',dato:'',prob:'',sorted:{},w1:'',w2:'',w3:'',acc:'',chk:[]};
+try{const s=JSON.parse(localStorage.getItem('lab-arrayan')||'null');if(s)Object.assign(S,s)}catch(e){}
+const save=()=>{try{localStorage.setItem('lab-arrayan',JSON.stringify(S))}catch(e){}};
+const esc=s=>String(s).replace(/[&<>"']/g,c=>({'&':'&amp;','<':'&lt;','>':'&gt;','"':'&quot;',"'":'&#39;'}[c]));
+const fmt=n=>n.toFixed(2).replace(/0$/,'').replace('.',',');
+
+const STEPS=['Expediente','1 · Dato','2 · Problema','3 · Causa','4 · Acción','Comparar'];
+
+const ITEMS=[
+['En las reuniones puedo decir lo que pienso sin temor.','Confianza',[4,3,3,2,2,1]],
+['Las decisiones importantes se conversan con el equipo antes de tomarse.','Participación en las decisiones',[3,2,2,1,1,1]],
+['Las tareas se reparten de manera justa.','Distribución del trabajo',[4,3,2,2,1,1]],
+['Me siento parte del equipo, cualquiera sea mi cargo o mi jornada.','Pertenencia',[4,4,3,2,2,1]],
+['La información importante llega a tiempo a todas las personas.','Comunicación',[4,3,2,2,2,1]],
+['Mis opiniones se toman en cuenta.','Participación en las decisiones',[4,4,3,1,1,1]],
+['Entre colegas conversamos sobre cómo enseñamos y cómo aprenden los estudiantes.','Colaboración pedagógica',[3,3,3,3,2,2]],
+['Cuando hay un conflicto, lo conversamos en vez de evitarlo.','Manejo de conflictos',[3,3,3,3,2,2]],
+['Se reconoce el trabajo que hago.','Reconocimiento',[4,4,4,3,3,3]],
+['En esta escuela se pueden probar cosas nuevas, aunque no salgan bien.','Apertura a probar cosas nuevas',[4,3,3,3,3,2]]
+];
+const COL=['#5d5663','#A39BA8','#8AE1FC','#4059AD'],TXT=['#fff','#1b2140','#1b2140','#fff'];
+const avg=a=>a.reduce((x,y)=>x+y,0)/a.length;
+const band=v=>v>=3?['b-f','Fortaleza']:v>=2.5?['b-a','Atención']:['b-l','Alerta'];
+
+const OPEN=[
+'Lo que cuida: el cariño, la once de los viernes. Lo que daña: que las cosas lleguen decididas.',
+'Cuida: que nos ayudamos. Daña: que siempre somos las mismas las que hacemos todo.',
+'Cuida: la directora se la juega por la escuela. Daña: a veces me entero de las cosas por los apoderados.',
+'Cuida: los niños. Daña: el apuro, todo es para ayer.',
+'Cuida: que nos reímos harto. Daña: que en el consejo nadie dice lo que piensa y después se dice en el pasillo.',
+'Cuida: el compromiso de todos. Daña: no sé.'
+];
+
+const CONV=[
+['La tía (asistente de la educación)','La fecha de la muestra la supe en el consejo, igual que todos. Yo sabía que el viernes a las tres las mamás del packing no podían. Vinieron 11 familias de 30.'],
+['Gladys (profesora)','Acá las cosas se deciden en la oficina y en el consejo se informan. Siempre ha sido así, con esta directora y con la anterior.'],
+['Tomás (profesor)','Yo propongo cosas, pero si Marta ya habló con el Servicio, ¿qué voy a decir?'],
+['Asistente de la educación','A nosotras no nos preguntan, nos avisan. Y a veces ni eso.'],
+['Marta (directora)','Yo siento que si no decido yo, no se decide nada. El Servicio me llama y me pide respuestas al tiro. Estoy sola con todo.'],
+['Gladys (profesora)','Que lo importante se converse antes de que esté decidido. Con eso me conformo.']
+];
+const KIDS=[
+['Benjamín, 3° básico','Profe, ¿por qué no nos preguntaron qué queríamos mostrar?'],
+['Estudiante de 6° básico','Yo quería mostrar el huerto, pero ya estaba todo decidido.']
+];
+
+const EV=[
+['e1','Encuesta','dec','Ítem 2 · «Las decisiones importantes se conversan antes de tomarse»: 1,67. Es el ítem más bajo.'],
+['o1','Observación','dec','Pauta: la decisión «ya venía tomada». La última palabra la tuvo la directora.'],
+['c1','Conversación','dec','Gladys: «Acá las cosas se deciden en la oficina y en el consejo se informan».'],
+['e3','Encuesta','tra','Ítem 3 · «Las tareas se reparten de manera justa»: 2,17 (alerta).'],
+['e4','Encuesta','cli','Ítem 9 · «Se reconoce el trabajo que hago»: 3,5 (fortaleza).'],
+['o2','Observación','dec','Turnos: la directora habla 14 veces y la asistente 3, dos de ellas interrumpida.'],
+['c2','Conversación','dec','Asistente: «A nosotras no nos preguntan, nos avisan».'],
+['o3','Observación','tra','La asistente termina ofreciéndose para hacer las guirnaldas.'],
+['e2','Encuesta','dec','Ítem 6 · «Mis opiniones se toman en cuenta»: 2,33. Tres personas marcan 1 y dos marcan 4.'],
+['o4','Observación','cli','Humor que pincha y risas que tapan la incomodidad.'],
+['c3','Conversación','tra','Respuesta abierta: «Siempre somos las mismas las que hacemos todo».'],
+['k1','Estudiantes','dec','Estudiante de 6°: «Yo quería mostrar el huerto, pero ya estaba todo decidido».']
+];
+const THEME={dec:'cómo se toman las decisiones',tra:'cómo se reparte el trabajo',cli:'el ánimo del equipo'};
+
+const PROBS=[
+['A','Las decisiones que afectan a todos se toman antes de que el equipo pueda opinar.','alto','alta','Alto impacto: la muestra se hizo en un horario en que las familias del packing no podían venir (llegaron 11 de 30). Y es factible, porque cambiar cómo se decide depende del propio equipo. Empieza aquí.'],
+['B','Las tareas extra recaen siempre en las mismas personas.','bajo','alta','Importa, y se puede mejorar rápido con una tabla de turnos. Pero buena parte es consecuencia de A: si nadie pregunta, las tareas también se reparten sin preguntar.'],
+['C','La información llega tarde a las asistentes y a la profesora de media jornada.','bajo','alta','Es técnico: con avisos por escrito se resuelve al tiro. Vale la pena hacerlo de inmediato, como un logro rápido.'],
+['D','El servicio local pide respuestas con plazos muy cortos.','alto','baja','Pesa mucho, pero no depende solo del equipo. Se trabaja por etapas: por ejemplo, Marta puede pedir plazos de al menos una semana.']
+];
+
+const SORT=[
+['Marta es autoritaria.','culpable','Es un juicio sobre una persona y cierra la conversación. Además, Gladys cuenta que pasaba lo mismo con la directora anterior: el patrón es más grande que Marta.'],
+['Desde antes de Marta existe la costumbre de decidir en la oficina e informar en el consejo.','causa','Describe un patrón de la escuela, y un patrón se puede cambiar. Es una regla no escrita: un rasgo de la cultura.'],
+['Las asistentes no participan porque no les interesa.','culpable','Es una suposición, y los datos la contradicen: en la reunión la tía intentó hablar dos veces y la cortaron.'],
+['Marta carga sola la presión del servicio local y no hay un espacio para decidir en equipo.','causa','Explica por qué la decisión se toma rápido y arriba, sin culpar a nadie.'],
+['Al equipo le acomoda callar en el consejo y conversarlo en el pasillo.','causa','Es incómoda, pero útil: incluye a todos, no solo a quien decide.'],
+['Gladys no quiere que cambie nada.','culpable','Gladys defiende el baile, pero en la conversación pide justamente que lo importante se converse antes de decidirse.']
+];
+
+const CHK=['Dice qué se hará','Dice quién lo hará','Dice cuándo','Dice cómo sabremos si avanzó','Responde a la causa, no solo al síntoma','Quien lidera también cambia algo'];
+
+const TEAM={
+dato:['Tres fuentes coinciden, y además están las voces de los estudiantes. El ítem 2 es el más bajo de la encuesta (1,67), y el 6 muestra un equipo dividido: tres personas marcan 1 y dos marcan 4. En la reunión observada la decisión «ya venía tomada», y la asistente habló 3 veces, dos de ellas interrumpida. En la conversación, Gladys dice que «se decide en la oficina y en el consejo se informa», y una asistente dice que «nos avisan». Una estudiante de 6° cuenta que «ya estaba todo decidido».','El 1,67 solo no basta. Lo que vuelve sólida la evidencia es que la observación y la conversación dicen lo mismo. Mira también lo que no calza: el ítem 9 (3,5) muestra que el equipo se siente reconocido. El cariño existe; lo que falta es otra cosa.'],
+prob:['Las decisiones que afectan al equipo y a las familias, como la fecha y el contenido de la muestra, se toman antes de que el equipo pueda opinar.','Tiene alto impacto y es factible. El aviso tardío (ítem 5) es técnico y se resuelve aparte, de inmediato, con avisos por escrito a las asistentes y a Gladys.'],
+causa:['En El Arrayán hay una costumbre que viene de antes de Marta: decidir en la oficina e informar en el consejo. Esa costumbre se mantiene por dos razones. Marta carga sola la presión del servicio local, que le pide respuestas al tiro. Y al equipo también le acomoda: es más fácil callar en el consejo y conversarlo en el pasillo.','Es una causa y no un culpable: describe un patrón que comparten todos, también Marta («estoy sola con todo») y quienes callan. Fíjate que es un rasgo de la cultura y no del clima. El clima es cálido, pero la regla no escrita es «aquí se informa, no se decide».'],
+acc:['Desde marzo, toda decisión que afecte al equipo o a las familias entrará a la tabla del consejo antes de cerrarse, y el equipo tendrá una semana para opinar. Marta le pedirá al servicio local plazos de al menos una semana. En los consejos, la primera ronda de opiniones empezará por quien menos habla, y la facilitación rotará entre todos, incluidas las asistentes. La próxima muestra la decidirán juntos el equipo y los estudiantes de 5° y 6°. En junio se repetirán los ítems 2 y 6 de la encuesta, con la meta de llegar a 2,5 o más, y Tomás volverá a aplicar la pauta en un consejo.','Dice qué se hará, quién, cuándo y cómo se sabrá si funcionó. Responde a la causa (cómo se decide) y no al síntoma (el silencio). Y Marta se incluye: compartir la decisión es su pérdida, y también su alivio. Antes de darla por cerrada, se devuelve al equipo.']
+};
+
+const app=document.getElementById('app'),nav=document.getElementById('nav');
+const filled=i=>[true,S.ev.length>1&&S.dato.trim(),S.prio&&S.prob.trim(),S.w1.trim(),S.acc.trim(),false][i];
+
+function drawNav(){nav.innerHTML=STEPS.map((s,i)=>`<button data-go="${i}" ${i===S.step?'aria-current="step"':''} class="${filled(i)&&i&&i!==S.step?'done':''}">${s}</button>`).join('')}
+function navRow(){const p=S.step>0?`<button data-go="${S.step-1}">← Anterior</button>`:'<span></span>';const n=S.step<5?`<button class="main" data-go="${S.step+1}">${S.step===0?'Empezar a analizar':'Siguiente'} →</button>`:'';return `<div class="navrow">${p}${n}</div>`}
+
+function vEncuesta(){
+ return `<p class="small">Respondieron las 6 personas del equipo: la directora, 2 docentes y 3 asistentes de la educación. Encuesta anónima, escala de 1 a 4.</p>
+ <div class="legend">${['1 Muy en desacuerdo','2 En desacuerdo','3 De acuerdo','4 Muy de acuerdo'].map((l,i)=>`<span><i style="background:${COL[i]}"></i>${l}</span>`).join('')}</div>
+ <div class="card">${ITEMS.map((it,i)=>{const v=avg(it[2]),b=band(v),c=[1,2,3,4].map(k=>it[2].filter(x=>x===k).length);
+  return `<div class="row"><div class="it"><b>${i+1}.</b> ${it[0]}<span class="dim">${it[1]}</span></div>
+  <div class="bar" role="img" aria-label="${c.map((n,k)=>n+' personas marcan '+(k+1)).join(', ')}">${c.map((n,k)=>n?`<span style="width:${n/6*100}%;background:${COL[k]};color:${TXT[k]}">${n}</span>`:'').join('')}</div>
+  <div class="avg">${fmt(v)}<span class="band ${b[0]}">${b[1]}</span></div></div>`}).join('')}</div>
+ <h3 style="margin-top:22px">Pregunta abierta: ¿qué cuida el buen clima y qué lo daña?</h3>
+ <div class="quotes">${OPEN.map(o=>`<div class="q">«${o}»</div>`).join('')}</div>`}
+
+function vObs(){
+ const T=[['Directora',14,'interrumpe 2'],['Docente (Tomás)',7,''],['Docente (Gladys)',6,'interrumpe 1'],['Asistente',3,'interrumpida 2']];
+ return `<p class="small">Tomás completó la pauta de observación del kit apenas terminó la reunión en que se preparó la muestra. Es la reunión que escuchaste en la viñeta «Cinco minutos de reunión».</p>
+ <div class="grid2">
+  <div class="card"><h3>¿Quién habla?</h3><div class="turns">${T.map(t=>`<div><span>${t[0]}${t[2]?`<span class="dim">${t[2]}</span>`:''}</span><span class="f" style="width:${t[1]/14*100}%"></span><b>${t[1]}</b></div>`).join('')}</div><p class="small" style="margin-top:8px">¿A quién le hablan más? A la directora.</p></div>
+  <div class="card"><h3>¿Cómo se decide?</h3><div class="chips"><span>La decisión ya venía tomada</span><span class="off">Se discute y se llega a acuerdo</span><span class="off">Se vota</span></div><p style="margin-top:10px">¿Quién dijo la última palabra? <b>La directora</b>: «Entonces quedamos todos de acuerdo».</p></div>
+  <div class="card"><h3>¿Qué se calla?</h3><p>Tema que nadie retoma: el horario de las familias del packing (la asistente lo intenta 2 veces).</p><p>Quién habla menos: la asistente.</p><p>Silencio largo: 5 segundos después de «¿Alguien tiene algo más?». Justo después se cierra la reunión.</p></div>
+  <div class="card"><h3>¿Cómo se siente?</h3><div class="therm" role="img" aria-label="Tensión: inicio 2, mitad 4, final 3, en una escala de 1 a 5">${[['Inicio',2],['Mitad',4],['Final',3]].map(t=>`<div style="height:${t[1]/5*100}%">${t[1]}</div>`).join('')}</div><div style="display:flex;justify-content:space-around;font-size:13px;color:var(--soft)"><span>Inicio</span><span>Mitad</span><span>Final</span></div>
+  <div class="chips" style="margin-top:10px"><span>Humor que pincha</span><span>Risas que tapan la incomodidad</span><span class="off">Escucha atenta</span></div></div>
+  <div class="card"><h3>Señales de cultura</h3><p>«Como siempre» aparece 3 veces. «Siempre hemos hecho el baile». «No nos vamos a pelear por un baile».</p></div>
+  <div class="card note"><h3 style="color:inherit">Nota de Tomás, después</h3><p>En el pasillo, Gladys y la tía conversaron lo que nadie dijo en la reunión: que todo «venía cocinado» y que el viernes a las tres no iban a venir las familias.</p></div>
+ </div>`}
+
+function vConv(){
+ return `<p class="small">La semana después de la muestra, Marta le pidió a Tomás que facilitara una conversación con el guion del kit. Duró 40 minutos. Estas son frases textuales, anotadas sin nombres y presentadas aquí con autorización del equipo.</p>
+ <div class="quotes">${CONV.map(c=>`<div class="q"><b>${c[0]}</b>«${c[1]}»</div>`).join('')}</div>
+ <h3 style="margin-top:22px">Y los estudiantes</h3><p class="small">Después de la muestra, Tomás y Marta les preguntaron a sus cursos qué les había parecido.</p>
+ <div class="quotes">${KIDS.map(c=>`<div class="q" style="border-left-color:var(--yel)"><b>${c[0]}</b>«${c[1]}»</div>`).join('')}</div>`}
+
+function vExp(){
+ const tabs=['Encuesta','Observación','Conversación'];
+ return `<h2>El expediente</h2><p>Revisa las tres fuentes con calma, como si fueras parte del equipo. Todavía no busques soluciones: primero mira qué dicen los datos y dónde coinciden.</p>
+ <div class="tabs" role="tablist">${tabs.map((t,i)=>`<button role="tab" aria-selected="${S.tab===i}" data-tab="${i}">${t}</button>`).join('')}</div>
+ <div role="tabpanel">${[vEncuesta,vObs,vConv][S.tab]()}</div>
+ <p class="small" style="margin-top:16px">Escuela, personas y datos ficticios, construidos a partir de experiencias de escuelas rurales.</p>`}
+
+function fbDato(){
+ if(S.ev.length<2)return `<div class="fb">Elige al menos dos tarjetas que, a tu juicio, apunten a lo mismo.</div>`;
+ const sel=EV.filter(e=>S.ev.includes(e[0])),src=new Set(sel.map(e=>e[1]==='Estudiantes'?'Conversación':e[1])),th=new Set(sel.map(e=>e[2]));
+ if(th.size>1)return `<div class="fb bad">Tus tarjetas hablan de temas distintos (${[...th].map(t=>THEME[t]).join(', ')}). Triangular es mirar <b>un</b> tema desde varias fuentes. Quédate con las que apuntan a lo mismo.</div>`;
+ if(src.size<2)return `<div class="fb bad">Todas tus tarjetas vienen de la misma fuente (${[...src][0]}). Eso es una pista, todavía no una conclusión. Busca si otra fuente dice lo mismo.</div>`;
+ return `<div class="fb good">Bien triangulado: ${src.size} fuentes distintas hablan de ${THEME[[...th][0]]}. ${src.size===3?'Que coincidan las tres fuentes vuelve muy sólida la evidencia.':'Revisa si la tercera fuente también lo dice.'}</div>`}
+
+function vDato(){
+ return `<h2>Paso 1 · El dato: ¿qué dicen varias fuentes a la vez?</h2>
+ <p>Toca las tarjetas que apunten a un mismo tema. Para que el dato sea sólido, tienen que venir de al menos dos fuentes distintas.</p>
+ <div class="ev">${EV.map(e=>`<button aria-pressed="${S.ev.includes(e[0])}" data-ev="${e[0]}"><small>${e[1]}</small>${e[3]}</button>`).join('')}</div>
+ <div id="fb1">${fbDato()}</div>
+ <h3 style="margin-top:18px">Escribe tu dato en una o dos frases</h3>
+ <textarea data-f="dato" placeholder="Por ejemplo: la encuesta, la pauta y la conversación coinciden en que…">${esc(S.dato)}</textarea>`}
+
+function vProb(){
+ const q={'alto-alta':'Empieza aquí','alto-baja':'Planifícalo por etapas','bajo-alta':'Logro rápido','bajo-baja':'Déjalo para después'};
+ const cell=(i,f)=>{const k=i+'-'+f;const pins=PROBS.filter(p=>S.mat[p[0]]&&S.mat[p[0]].i===i&&S.mat[p[0]].f===f).map(p=>`<span class="pin">${p[0]}</span>`).join('');
+  const bg={'alto-alta':'var(--cel)','alto-baja':'var(--yel)','bajo-alta':'var(--yel)','bajo-baja':'var(--line)'}[k];
+  return `<div class="cell" style="background:${bg};color:${k==='bajo-baja'?'var(--ink)':'#1b2140'}"><b>${q[k]}</b>${pins}</div>`};
+ const allSet=PROBS.every(p=>S.mat[p[0]]&&S.mat[p[0]].i&&S.mat[p[0]].f);
+ return `<h2>Paso 2 · El problema priorizado: no puedes con todo</h2>
+ <p>Del expediente salen al menos cuatro problemas. Evalúa cada uno según su impacto (cuánto cambia el trabajo del equipo y el aprendizaje si mejora) y su factibilidad (si el equipo puede abordarlo este año, con lo que tiene).</p>
+ <div class="probs">${PROBS.map(p=>{const m=S.mat[p[0]]||{};return `<div class="prob"><b>${p[0]}.</b> ${p[1]}
+  <div class="seg"><b>Impacto</b>${['alto','bajo'].map(v=>`<button data-mat="${p[0]}" data-k="i" data-v="${v}" aria-pressed="${m.i===v}">${v}</button>`).join('')}</div>
+  <div class="seg"><b>Factibilidad</b>${['alta','baja'].map(v=>`<button data-mat="${p[0]}" data-k="f" data-v="${v}" aria-pressed="${m.f===v}">${v}</button>`).join('')}</div>
+  ${m.i&&m.f?`<div class="fb ${m.i===p[2]&&m.f===p[3]?'good':''}"><b>${m.i===p[2]&&m.f===p[3]?'Coincides con el equipo del curso.':'El equipo del curso lo ubicó en «impacto '+p[2]+', factibilidad '+p[3]+'».'}</b> ${p[4]}</div>`:''}</div>`}).join('')}</div>
+ <div class="matrix" aria-label="Matriz de impacto y factibilidad">
+  <div class="ax v">Impacto alto</div>${cell('alto','alta')}${cell('alto','baja')}
+  <div class="ax v">Impacto bajo</div>${cell('bajo','alta')}${cell('bajo','baja')}
+  <div></div><div class="ax">Factibilidad alta</div><div class="ax">Factibilidad baja</div>
+ </div>
+ ${allSet?`<h3>¿Cuál priorizas?</h3><div class="pick">${PROBS.map(p=>`<label><input type="radio" name="prio" value="${p[0]}" ${S.prio===p[0]?'checked':''}><span><b>${p[0]}.</b> ${p[1]}</span></label>`).join('')}</div>
+ <h3>Escribe el problema con tus palabras</h3><textarea data-f="prob" placeholder="Que se entienda qué pasa, a quién afecta y por qué importa.">${esc(S.prob)}</textarea>`:'<p class="small">Cuando evalúes los cuatro problemas, podrás elegir tu prioridad.</p>'}`}
+
+function vCausa(){
+ return `<h2>Paso 3 · La causa: ¿por qué pasa?</h2>
+ <p>Primero, un calentamiento. Algunas de estas frases son causas y otras son culpables disfrazados de causa. Clasifícalas.</p>
+ <div class="sort">${SORT.map((s,i)=>{const a=S.sorted[i];return `<div class="s">${s[0]}
+  <div class="seg">${['causa','culpable'].map(v=>`<button data-sort="${i}" data-v="${v}" aria-pressed="${a===v}">${v==='causa'?'Es una causa':'Es un culpable'}</button>`).join('')}</div>
+  ${a?`<div class="fb ${a===s[1]?'good':'bad'}"><b>${a===s[1]?'Así es.':'Míralo de nuevo.'}</b> ${s[2]}</div>`:''}</div>`}).join('')}</div>
+ <h3>Ahora sube tu propia escalera de los «¿por qué?»</h3>
+ <div class="ladder">
+  <div class="lv"><b>Problema</b><div class="card" style="padding:12px">${S.prob.trim()?esc(S.prob):'<span class="small">Aún no escribes tu problema en el paso 2.</span>'}</div></div>
+  <div class="lv"><b>¿Por qué?</b><textarea data-f="w1" placeholder="Porque…">${esc(S.w1)}</textarea></div>
+  <div class="lv"><b>¿Por qué?</b><textarea data-f="w2" placeholder="Porque…">${esc(S.w2)}</textarea></div>
+  <div class="lv"><b>¿Por qué?</b><textarea data-f="w3" placeholder="Porque…">${esc(S.w3)}</textarea></div>
+ </div>
+ <div class="note">Revisa tu última respuesta: ¿describe un patrón que comparte el equipo, o apunta a una persona? Una buena causa casi siempre incluye a quien lidera.</div>`}
+
+function vAcc(){
+ return `<h2>Paso 4 · La acción de mejora</h2>
+ <p>Escribe una acción que responda a la causa que encontraste. Que se pueda hacer: qué, quién, cuándo y cómo sabrán si avanzó.</p>
+ <textarea data-f="acc" style="min-height:150px" placeholder="Desde…, en…, (quién) hará…, y en (fecha) sabremos que avanzamos si…">${esc(S.acc)}</textarea>
+ <h3 style="margin-top:18px">Revisa tu acción</h3>
+ <div class="checks card">${CHK.map((c,i)=>`<label><input type="checkbox" data-chk="${i}" ${S.chk.includes(i)?'checked':''}> ${c}</label>`).join('')}</div>
+ <p class="small" style="margin-top:8px">Si te falta alguna casilla, vuelve a tu texto antes de comparar.</p>`}
+
+function vCmp(){
+ const mine=[['Dato',S.dato],['Problema priorizado',S.prob],['Causa',[S.w1,S.w2,S.w3].filter(x=>x.trim()).join('\n→ ')],['Acción de mejora',S.acc]];
+ const team=[['Dato',...TEAM.dato],['Problema priorizado',...TEAM.prob],['Causa',...TEAM.causa],['Acción de mejora',...TEAM.acc]];
+ return `<h2>Compara tu árbol con el del equipo del curso</h2>
+ <p>La versión del equipo no es la única respuesta correcta. Úsala para mirar tu trabajo: ¿llegaste a un lugar parecido por otro camino? ¿Qué viste tú que el equipo no vio?</p>
+ <div class="cmp">
+  <div><h3>Tu árbol</h3>${mine.map(m=>`<div class="lvl"><h4>${m[0]}</h4><div class="t ${m[1].trim()?'':'empty'}">${m[1].trim()?esc(m[1]):'Sin completar'}</div></div>`).join('')}
+   <button class="main" id="copy">Copiar mis respuestas</button> <span id="copied" class="small" aria-live="polite"></span></div>
+  <div><h3>La versión del equipo del curso</h3>${team.map(t=>`<div class="lvl"><h4>${t[0]}</h4><div class="t">${t[1]}</div><div class="c">${t[2]}</div></div>`).join('')}</div>
+ </div>
+ <div class="card" style="margin-top:18px"><h3>Para mirar tu trabajo</h3><p>1. ¿Tu dato se apoya en al menos dos fuentes?<br>2. ¿Tu causa describe un patrón o apunta a una persona?<br>3. ¿Separaste lo técnico (que se resuelve al tiro) de lo que exige cambiar cómo trabaja el equipo?<br>4. ¿Tu acción incluye a quien lidera?</p></div>
+ <div class="note" style="margin-top:14px"><b>Ahora, con tu escuela.</b> Aplica una herramienta del kit en tu establecimiento y sigue estos mismos cuatro pasos en la plantilla «Diagnóstico organizacional con evidencia».</div>`}
+
+function render(){drawNav();app.innerHTML=[vExp,vDato,vProb,vCausa,vAcc,vCmp][S.step]()+navRow()}
+
+app.addEventListener('click',e=>{
+ const b=e.target.closest('button,input[type=radio],input[type=checkbox]');if(!b)return;const d=b.dataset;
+ if(d.tab){S.tab=+d.tab;save();render();return}
+ if(d.ev){const i=S.ev.indexOf(d.ev);i<0?S.ev.push(d.ev):S.ev.splice(i,1);b.setAttribute('aria-pressed',i<0);document.getElementById('fb1').innerHTML=fbDato();save();return}
+ if(d.mat){S.mat[d.mat]=Object.assign({},S.mat[d.mat],{[d.k]:d.v});save();const y=scrollY;render();scrollTo(0,y);return}
+ if(d.sort){S.sorted[d.sort]=d.v;save();const y=scrollY;render();scrollTo(0,y);return}
+ if(b.name==='prio'){S.prio=b.value;if(!S.prob.trim()){S.prob=PROBS.find(p=>p[0]===b.value)[1];const y=scrollY;render();scrollTo(0,y)}save();return}
+ if(d.chk!==undefined){const i=+d.chk,k=S.chk.indexOf(i);k<0?S.chk.push(i):S.chk.splice(k,1);save();return}
+ if(b.id==='copy'){const t=`LABORATORIO EL ARRAYÁN · MI ÁRBOL DE PROBLEMAS\n\nDato:\n${S.dato}\n\nProblema priorizado:\n${S.prob}\n\nCausa (¿por qué?):\n${[S.w1,S.w2,S.w3].filter(x=>x.trim()).join('\n→ ')}\n\nAcción de mejora:\n${S.acc}`;
+  const m=document.getElementById('copied');navigator.clipboard.writeText(t).then(()=>m.textContent='Copiado. Pégalo en tu plantilla.',()=>m.textContent='No se pudo copiar. Selecciona el texto de tu árbol y cópialo a mano.');return}
+});
+document.addEventListener('click',e=>{const b=e.target.closest('[data-go]');if(!b)return;S.step=+b.dataset.go;save();render();document.getElementById('nav').scrollIntoView({block:'start'})});
+app.addEventListener('input',e=>{const f=e.target.dataset.f;if(f){S[f]=e.target.value;save()}});
+
+render();
+}
+</script>
+</body>
+</html>
